@@ -11,7 +11,11 @@ Money Trail é uma app de finanças pessoais para Windows. **Todos os dados fica
 
 ## Atualizações
 
-Quando houver uma versão nova, a app avisa-te no **número da versão, na barra lateral**. Clica, descarrega o novo instalador e corre-o por cima do antigo. **Os teus dados não são tocados por uma atualização.**
+Quando houver uma versão nova, o número da versão, na barra lateral, passa a dizer **Atualizar**. Clica: a app faz uma cópia de segurança, descarrega a versão nova, fecha e volta a abrir sozinha. **Os teus dados não são tocados pela instalação.**
+
+A app procura versões novas sempre que abre. Se só a minimizas, fecha-a no **X** e volta a abri-la de vez em quando.
+
+**Se tens a versão 0.5.0 ou mais antiga**, ainda tens de descarregar o instalador e corrê-lo por cima da app, sem a desinstalar. É a última vez.
 
 ## Os teus dados
 
