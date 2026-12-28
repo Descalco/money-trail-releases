@@ -1,6 +1,12 @@
 {
-  "version": "0.5.0",
-  "notes": "Balances, imports and totals now agree with your bank and with each other, and the Timeline and Forecast know what is coming.",
-  "pub_date": "2026-11-12",
-  "url": "https://github.com/Descalco/money-trail-releases/releases/download/v0.5.0/Money.Trail_0.5.0_x64-setup.exe"
+  "version": "0.6.0",
+  "notes": "One-click updates, the whole app in Portuguese, safer backups and imports that read your bank's files correctly.",
+  "pub_date": "2026-12-25T23:45:28.322Z",
+  "url": "https://github.com/Descalco/money-trail-releases/releases/download/v0.6.0/Money.Trail_0.6.0_x64-setup.exe",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Descalco/money-trail-releases/releases/download/v0.6.0/Money.Trail_0.6.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeUF0cnd2b2g3SEhYbkVMc0p1d21IYTFwU2RsKytQL3lCb3pTbGhiQlhpaFhwb0t3QlNYcFBhSWswaWQyS2F1QmY1VFpGYldweFg0SExQVEdIbkd2MDhhMmt6RWVFUGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQyMzI3CWZpbGU6TW9uZXkgVHJhaWxfMC42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wCjg3MlhUdmxhMHVCN004bk9hWVhuK0tCaVRxamNYVFBTZWFQazZLZWdlMTUra2EwYy9rQkFLdEpLTVJkVVA3S0JzcFkwWGhrYndLdmlhdFZXRDhtV0NBPT0K"
+    }
+  }
 }
